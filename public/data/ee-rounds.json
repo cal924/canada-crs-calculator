@@ -1,98 +1,107 @@
 {
- "updatedAt": "2026-11-26T15:08:26.872Z",
+ "updatedAt": "2026-12-08T02:05:11.600Z",
  "source": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json",
  "roundsPage": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html",
  "invitationUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds/invitations.html?q=",
- "latestDrawDate": "2026-11-26",
+ "latestDrawDate": "2026-12-07",
  "distribution": {
-  "asOf": "November 22, 2026",
+  "asOf": "December 6, 2026",
   "buckets": [
    {
     "range": "601–1200",
-    "count": 2068
+    "count": 779
    },
    {
     "range": "501–600",
-    "count": 43754
+    "count": 46437
    },
    {
     "range": "451–500",
-    "count": 66810
+    "count": 66437
    },
    {
     "range": "491–500",
     "sub": true,
-    "count": 11199
+    "count": 11233
    },
    {
     "range": "481–490",
     "sub": true,
-    "count": 12464
+    "count": 12618
    },
    {
     "range": "471–480",
     "sub": true,
-    "count": 15296
+    "count": 15352
    },
    {
     "range": "461–470",
     "sub": true,
-    "count": 14435
+    "count": 14302
    },
    {
     "range": "451–460",
     "sub": true,
-    "count": 13416
+    "count": 12932
    },
    {
     "range": "401–450",
-    "count": 56261
+    "count": 53176
    },
    {
     "range": "441–450",
     "sub": true,
-    "count": 12147
+    "count": 11828
    },
    {
     "range": "431–440",
     "sub": true,
-    "count": 11716
+    "count": 11329
    },
    {
     "range": "421–430",
     "sub": true,
-    "count": 10611
+    "count": 10270
    },
    {
     "range": "411–420",
     "sub": true,
-    "count": 10522
+    "count": 9932
    },
    {
     "range": "401–410",
     "sub": true,
-    "count": 11265
+    "count": 9817
    },
    {
     "range": "351–400",
-    "count": 45934
+    "count": 45586
    },
    {
     "range": "301–350",
-    "count": 16627
+    "count": 16290
    },
    {
     "range": "0–300",
-    "count": 7238
+    "count": 7097
    },
    {
     "range": "total",
     "total": true,
-    "count": 238692
+    "count": 235802
    }
   ]
  },
  "rounds": [
+  {
+   "number": "457",
+   "date": "2026-12-07",
+   "name": "Provincial Nominee Program",
+   "category": "Provincial Nominee Program",
+   "size": 717,
+   "crs": 688,
+   "tieBreak": "October 9, 2026 at 17:41:43 UTC"
+  },
   {
    "number": "456",
    "date": "2026-11-26",
